@@ -1,0 +1,13 @@
+
+> museumguide@0.1.0 build
+> vite build --sourcemap
+
+[36mvite v5.0.0 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 1642 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mbuild/[22m[32mindex.html                 [39m[1m[2m    0.86 kB[22m[1m[22m[2m │ gzip:   0.49 kB[22m
+[2mbuild/[22m[35massets/index-BRoIZhVq.css  [39m[1m[2m   31.11 kB[22m[1m[22m[2m │ gzip:   6.23 kB[22m
+[2mbuild/[22m[36massets/index-BWzV_8Qv.js   [39m[1m[2m1,438.58 kB[22m[1m[22m[2m │ gzip: 259.02 kB[22m[2m │ map: 2,969.33 kB[22m
+[32m✓ built in 21.44s[39m
